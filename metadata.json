@@ -1,0 +1,8 @@
+{
+  "name": "Gurukul Classes!!!!!",
+  "description": "A comprehensive educational platform for students (10-12, JEE, NEET, MHTCET) and teachers, featuring lecture management, attendance tracking, and AI-powered study assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
