@@ -1,3 +1,4 @@
+
 const BASE_URL = import.meta.env.VITE_BACKEND_URL || "https://gurukul-academy-backend.onrender.com";
 
 export const registerUser = async (data: {
